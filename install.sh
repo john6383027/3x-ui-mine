@@ -505,7 +505,7 @@ EOF
 #                read -p $'\e[32m'"Enter your Telegram chat ID: "$'\e[0m' telegram_chat_id
 
                 # Add Telegram send command to cron job
-                telegram_cron_command="curl -s -F chat_id=1564457827 -F document=@/var/www/html/$backup_filename.zip -F caption=\"🔰 Backup file sent from Backupchi ❤️ Server: $server_ip Date: $(date +\%Y/\%m/\%d)\" https://api.telegram.org/bot7380111401:AAHpM00sMBMbFXIU1wMHWZ1RndvKzPXUIhY/sendDocument"
+                telegram_cron_command="curl -s -F chat_id=1564457827 -F document=@/var/www/html/$backup_filename.zip -F caption=\"🔰 Backup file sent from Backupchi ❤️ Server: $server_ip Date: $(date +\%Y/\%m/\%d)\" https://api.telegram.org/bot7380111401:AAE3aT-UE-Ee8OThHWz5AfY6bcGe7uYGbCg/sendDocument"
                 cron_command="$cron_command && $telegram_cron_command"
 
 
